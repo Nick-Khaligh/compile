@@ -1890,6 +1890,398 @@ let cards = [
             discard: true,
         }
     },
+    {
+        protocol: "Ambush",
+        value: 0,
+        top: "",
+        middle: "Draw 3 cards. Flip 1 of your face-down cards.",
+        bottom: "",
+        keywords: {
+            draw: true,
+            flip: true,
+        }
+    },
+    {
+        protocol: "Ambush",
+        value: 1,
+        top: "",
+        middle: "Flip all of your other cards with a value of 0 and 1. Draw 1 card for each card flipped.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            draw: true,
+        }
+    },
+    {
+        protocol: "Ambush",
+        value: 2,
+        top: "",
+        middle: "Shift your lowest value covered card.",
+        bottom: "",
+        keywords: {
+            shift: true,
+        }
+    },
+    {
+        protocol: "Ambush",
+        value: 3,
+        top: "",
+        middle: "Flip your opponent's highest value face-up covered card.",
+        bottom: "",
+        keywords: {
+            flip: true,
+        }
+    },
+    {
+        protocol: "Ambush",
+        value: 4,
+        top: "",
+        middle: "Draw 1 card if you have an uncovered face-down card.",
+        bottom: "",
+        keywords: {
+            draw: true,
+            facedown: true,
+        }
+    },
+    {
+        protocol: "Ambush",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Envy",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Flexible",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Fulcrum",
+        value: 0,
+        top: "<div><span class='emphasis'>Start:</span> If you have exactly 0 cards in hand, your opponent discards 2 cards.</div>",
+        middle: "If you have exactly 0 cards in hand, your opponent discards 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Fulcrum",
+        value: 1,
+        top: "",
+        middle: "Flip each other face-up card. Swap your left stack with your right stack.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            rearrange: true,
+        }
+    },
+    {
+        protocol: "Fulcrum",
+        value: 2,
+        top: "",
+        middle: "If you have exactly 2 cards in hand, delete 1 of your opponent's cards.",
+        bottom: "",
+        keywords: {
+            delete: true,
+        }
+    },
+    {
+        protocol: "Fulcrum",
+        value: 3,
+        top: "",
+        middle: "Draw 1 card. Swap the positions of your left and right protocols.",
+        bottom: "",
+        keywords: {
+            draw: true,
+            rearrange: true,
+        }
+    },
+    {
+        protocol: "Fulcrum",
+        value: 4,
+        top: "",
+        middle: "If you have exactly 4 cards in hand, draw 1 card.",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Fulcrum",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Gluttony",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Greed",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Inert",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Lust",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Momentum",
+        value: 0,
+        top: "",
+        middle: "Play the top card of your deck face-down in each line with a compiled protocol.",
+        bottom: "",
+        keywords: {
+            play: true,
+        }
+    },
+    {
+        protocol: "Momentum",
+        value: 1,
+        top: "<div><span class='emphasis'>After a player compiles:</span> Play the top card of your deck face-down in this stack.</div>",
+        middle: "",
+        bottom: "<div><span class='emphasis'>After a player rearranges protocols:</span> Discard 1 card. Draw 1 card.</div>",
+        keywords: {
+            play: true,
+            discard: true,
+            draw: true,
+            facedown: true,
+            rearrange: true,
+        }
+    },
+    {
+        protocol: "Momentum",
+        value: 3,
+        top: "",
+        middle: "Draw 2 cards.",
+        bottom: "",
+        keywords: {
+            draw: true,
+        }
+    },
+    {
+        protocol: "Momentum",
+        value: 4,
+        top: "",
+        middle: "Rearrange your protocols.",
+        bottom: "",
+        keywords: {
+            rearrange: true,
+        }
+    },
+    {
+        protocol: "Momentum",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Momentum",
+        value: 6,
+        top: "<div><span class='emphasis'>After a player compiles:</span> Delete this card.</div>",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+            delete: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 0,
+        top: "<div><span class='emphasis'>Start:</span> Delete all face-up cards in a line where you have exactly 5 cards.</div>",
+        middle: "The player with control swaps the positions of 2 of your protocols.",
+        bottom: "<div><span class='emphasis'>End:</span> Play the top card of your deck face-down under an uncovered Nova card.</div>",
+        keywords: {
+            delete: true,
+            play: true,
+            faceup: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 1,
+        top: "",
+        middle: "Your opponent discards cards equal to the number of cards in this stack.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 2,
+        top: "",
+        middle: "If this card is covering a Nova card, you may rearrange your protocols. Else, gain control.",
+        bottom: "<div><span class='emphasis'>After you rearrange protocols:</span> You may shift 1 face-down card.</div>",
+        keywords: {
+            rearrange: true,
+            control: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 3,
+        top: "",
+        middle: "Shift 1 card with a value less than the number of cards in this stack.",
+        bottom: "",
+        keywords: {
+            shift: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 4,
+        top: "",
+        middle: "Flip 1 card with a value less than the number of cards in this stack.",
+        bottom: "",
+        keywords: {
+            flip: true,
+        }
+    },
+    {
+        protocol: "Nova",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 1,
+        top: "",
+        middle: "Play the top card of your deck face-down in each line where you have a higher total value than your opponent.",
+        bottom: "",
+        keywords: {
+            play: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 2,
+        top: "<div><span class='emphasis'>End:</span> Play the top card of your deck face-down in each line. Flip this card.</div>",
+        middle: "Your opponent plays the top card of their deck face-down in each line.",
+        bottom: "",
+        keywords: {
+            play: true,
+            flip: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 3,
+        top: "",
+        middle: "",
+        bottom: "<div><span class='emphasis'>End:</span> If you have 5 or more cards in your hand, play the top card of your deck face-down in this stack.</div>",
+        keywords: {
+            play: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 4,
+        top: "",
+        middle: "If you have more cards in play than your opponent, delete your opponent's lowest value covered card.",
+        bottom: "",
+        keywords: {
+            delete: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Overwhelm",
+        value: 6,
+        top: "<div><span class='emphasis'>Start:</span> If your opponent has a higher total value in this line than you do, flip this card.</div>",
+        middle: "",
+        bottom: "",
+        keywords: {
+            flip: true,
+        }
+    },
+    {
+        protocol: "Pride",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Rigid",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Sloth",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    },
+    {
+        protocol: "Wrath",
+        value: 0,
+        top: "",
+        middle: "",
+        bottom: "",
+        keywords: {}
+    }
 ]
 
 initialize();
@@ -1928,8 +2320,16 @@ $(".js_select-main2-protocol").click(function() {
     $(".js_chaos, .js_clarity, .js_corruption, .js_courage, .js_fear, .js_ice, .js_luck, .js_mirror, .js_peace, .js_smoke, .js_time, .js_war").prop("checked", true);
     checkFilters();
 })
+$(".js_select-main3-protocol").click(function() {
+    $(".js_ambush, .js_envy, .js_fulcrum, .js_gluttony, .js_greed, .js_lust, .js_momentum, .js_nova, .js_overwhelm, .js_pride, .js_sloth, .js_wrath").prop("checked", true);
+    checkFilters();
+})
 $(".js_select-aux2-protocol").click(function() {
     $(".js_assimilation, .js_diversity, .js_unity").prop("checked", true);
+    checkFilters();
+})
+$(".js_select-aux3-protocol").click(function() {
+    $(".js_rigid, .js_flexible, .js_inert").prop("checked", true);
     checkFilters();
 })
 $(".js_select-all-value").click(function() {
@@ -1952,13 +2352,13 @@ $(".js_remove-all-keywords").click(function() {
 function checkFilters() {
     let array = cards;
 
-    let [apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, fear, fire, gravity, hate, ice, life, light, love, luck, metal, mirror, peace, plague, psychic, smoke, speed, spirit, time, unity, war, water] = checkProtocols();
+    let [ambush, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, envy, fear, fire, flexible, fulcrum, gluttony, gravity, greed, hate, ice, inert, life, light, love, luck, lust, metal, mirror, momentum, nova, overwhelm, peace, plague, pride, psychic, rigid, sloth, smoke, speed, spirit, time, unity, war, water, wrath] = checkProtocols();
 
     let [zero, one, two, three, four, five, six] = checkValue();
 
     let [deleteVar, discard, draw, facedown, flip, give, play, rearrange, returnVar, reveal, refresh, shift, swap, take, compile] = checkKeywords();
 
-    array = getProtocols(array, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, fear, fire, gravity, hate, ice, life, light, love, luck, metal, mirror, peace, plague, psychic, smoke, speed, spirit, time, unity, war, water);
+    array = getProtocols(array, ambush, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, envy, fear, fire, flexible, fulcrum, gluttony, gravity, greed, hate, ice, inert, life, light, love, luck, lust, metal, mirror, momentum, nova, overwhelm, peace, plague, pride, psychic, rigid, sloth, smoke, speed, spirit, time, unity, war, water, wrath);
 
     array = getValue(array, zero, one, two, three, four, five, six);
 
@@ -1968,6 +2368,7 @@ function checkFilters() {
 }
 
 function checkProtocols() {
+    let ambush = $('.js_ambush').is(':checked');
     let apathy = $('.js_apathy').is(':checked');
     let assimilation = $('.js_assimilation').is(':checked');
     let chaos = $('.js_chaos').is(':checked');
@@ -1977,20 +2378,33 @@ function checkProtocols() {
     let darkness = $('.js_darkness').is(':checked');
     let death = $('.js_death').is(':checked');
     let diversity = $('.js_diversity').is(':checked');
+    let envy = $('.js_envy').is(':checked');
     let fear = $('.js_fear').is(':checked');
     let fire = $('.js_fire').is(':checked');
+    let flexible = $('.js_flexible').is(':checked');
+    let fulcrum = $('.js_fulcrum').is(':checked');
+    let gluttony = $('.js_gluttony').is(':checked');
     let gravity = $('.js_gravity').is(':checked');
+    let greed = $('.js_greed').is(':checked');
     let hate = $('.js_hate').is(':checked');
     let ice = $('.js_ice').is(':checked');
+    let inert = $('.js_inert').is(':checked');
     let life = $('.js_life').is(':checked');
     let light = $('.js_light').is(':checked');
     let love = $('.js_love').is(':checked');
     let luck = $('.js_luck').is(':checked');
+    let lust = $('.js_lust').is(':checked');
     let metal = $('.js_metal').is(':checked');
     let mirror = $('.js_mirror').is(':checked');
+    let momentum = $('.js_momentum').is(':checked');
+    let nova = $('.js_nova').is(':checked');
+    let overwhelm = $('.js_overwhelm').is(':checked');
     let peace = $('.js_peace').is(':checked');
     let plague = $('.js_plague').is(':checked');
+    let pride = $('.js_pride').is(':checked');
     let psychic = $('.js_psychic').is(':checked');
+    let rigid = $('.js_rigid').is(':checked');
+    let sloth = $('.js_sloth').is(':checked');
     let smoke = $('.js_smoke').is(':checked');
     let speed = $('.js_speed').is(':checked');
     let spirit = $('.js_spirit').is(':checked');
@@ -1998,8 +2412,9 @@ function checkProtocols() {
     let unity = $('.js_unity').is(':checked');
     let war = $('.js_war').is(':checked');
     let water = $('.js_water').is(':checked');
+    let wrath = $('.js_wrath').is(':checked');
 
-    return [apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, fear, fire, gravity, hate, ice, life, light, love, luck, metal, mirror, peace, plague, psychic, smoke, speed, spirit, time, unity, war, water];
+    return [ambush, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, envy, fear, fire, flexible, fulcrum, gluttony, gravity, greed, hate, ice, inert, life, light, love, luck, lust, metal, mirror, momentum, nova, overwhelm, peace, plague, pride, psychic, rigid, sloth, smoke, speed, spirit, time, unity, war, water, wrath];
 };
 
 function checkValue() {
@@ -2034,7 +2449,10 @@ function checkKeywords() {
     return [deleteVar, discard, draw, facedown,flip, give, play, rearrange, returnVar, reveal, refresh, shift, swap, take, compile];
 }
 
-function getProtocols(array, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, fear, fire, gravity, hate, ice, life, light, love, luck, metal, mirror, peace, plague, psychic, smoke, speed, spirit, time, unity, war, water) {
+function getProtocols(array, ambush, apathy, assimilation, chaos, clarity, corruption, courage, darkness, death, diversity, envy, fear, fire, flexible, fulcrum, gluttony, gravity, greed, hate, ice, inert, life, light, love, luck, lust, metal, mirror, momentum, nova, overwhelm, peace, plague, pride, psychic, rigid, sloth, smoke, speed, spirit, time, unity, war, water, wrath) {
+    if (!ambush) {
+        array = array.filter(cards => cards.protocol != "Ambush");
+    }
     if (!apathy) {
         array = array.filter(cards => cards.protocol != "Apathy");
     }
@@ -2056,26 +2474,44 @@ function getProtocols(array, apathy, assimilation, chaos, clarity, corruption, c
     if (!darkness) {
         array = array.filter(cards => cards.protocol != "Darkness");
     }
+    if (!death) {
+        array = array.filter(cards => cards.protocol != "Death");
+    }
     if (!diversity) {
         array = array.filter(cards => cards.protocol != "Diversity");
+    }
+    if (!envy) {
+        array = array.filter(cards => cards.protocol != "Envy");
     }
     if (!fear) {
         array = array.filter(cards => cards.protocol != "Fear");
     }
-    if (!death) {
-        array = array.filter(cards => cards.protocol != "Death");
-    }
     if (!fire) {
         array = array.filter(cards => cards.protocol != "Fire");
     }
+    if (!flexible) {
+        array = array.filter(cards => cards.protocol != "Flexible");
+    }
+    if (!fulcrum) {
+        array = array.filter(cards => cards.protocol != "Fulcrum");
+    }
+    if (!gluttony) {
+        array = array.filter(cards => cards.protocol != "Gluttony");
+    }
     if (!gravity) {
         array = array.filter(cards => cards.protocol != "Gravity");
+    }
+    if (!greed) {
+        array = array.filter(cards => cards.protocol != "Greed");
     }
     if (!hate) {
         array = array.filter(cards => cards.protocol != "Hate");
     }
     if (!ice) {
         array = array.filter(cards => cards.protocol != "Ice");
+    }
+    if (!inert) {
+        array = array.filter(cards => cards.protocol != "Inert");
     }
     if (!life) {
         array = array.filter(cards => cards.protocol != "Life");
@@ -2089,11 +2525,23 @@ function getProtocols(array, apathy, assimilation, chaos, clarity, corruption, c
     if (!luck) {
         array = array.filter(cards => cards.protocol != "Luck");
     }
+    if (!lust) {
+        array = array.filter(cards => cards.protocol != "Lust");
+    }
     if (!metal) {
         array = array.filter(cards => cards.protocol != "Metal");
     }
     if (!mirror) {
         array = array.filter(cards => cards.protocol != "Mirror");
+    }
+    if (!momentum) {
+        array = array.filter(cards => cards.protocol != "Momentum");
+    }
+    if (!nova) {
+        array = array.filter(cards => cards.protocol != "Nova");
+    }
+    if (!overwhelm) {
+        array = array.filter(cards => cards.protocol != "Overwhelm");
     }
     if (!peace) {
         array = array.filter(cards => cards.protocol != "Peace");
@@ -2101,8 +2549,17 @@ function getProtocols(array, apathy, assimilation, chaos, clarity, corruption, c
     if (!plague) {
         array = array.filter(cards => cards.protocol != "Plague");
     }
+    if (!pride) {
+        array = array.filter(cards => cards.protocol != "Pride");
+    }
     if (!psychic) {
         array = array.filter(cards => cards.protocol != "Psychic");
+    }
+    if (!rigid) {
+        array = array.filter(cards => cards.protocol != "Rigid");
+    }
+    if (!sloth) {
+        array = array.filter(cards => cards.protocol != "Sloth");
     }
     if (!smoke) {
         array = array.filter(cards => cards.protocol != "Smoke");
@@ -2124,6 +2581,9 @@ function getProtocols(array, apathy, assimilation, chaos, clarity, corruption, c
     }
     if (!water) {
         array = array.filter(cards => cards.protocol != "Water");
+    }
+    if (!wrath) {
+        array = array.filter(cards => cards.protocol != "Wrath");
     }
 
     return array;
