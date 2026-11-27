@@ -2277,11 +2277,68 @@ let cards = [
     {
         protocol: "Wrath",
         value: 0,
-        top: "",
-        middle: "",
+        top: "All cards with the highest value in this line do not add to a player's total value in this line.",
+        middle: "Play the top card of your deck face-down in this stack.",
         bottom: "",
-        keywords: {}
-    }
+        keywords: {
+            play: true,
+            facedown: true,
+        }
+    },
+    {
+        protocol: "Wrath",
+        value: 1,
+        top: "",
+        middle: "Draw 1 card.",
+        bottom: "<div><span class='emphasis'>End:</span> Lose control. If you did, delete 1 face-up card.</div>",
+        keywords: {
+            draw: true,
+            delete: true,
+            faceup: true
+        }
+    },
+    {
+        protocol: "Wrath",
+        value: 2,
+        top: "",
+        middle: "Flip all face-up cards in a line with the most cards.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            faceup: true,
+        }
+    },
+    {
+        protocol: "Wrath",
+        value: 3,
+        top: "",
+        middle: "Flip 1 face-up card.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            faceup: true,
+        }
+    },
+    {
+        protocol: "Wrath",
+        value: 4,
+        top: "",
+        middle: "Lose control. If you did, your opponent discards 2 cards.",
+        bottom: "",
+        keywords: {
+            discard: true
+        }
+    },
+    {
+        protocol: "Wrath",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true
+        }
+    },
 ]
 
 initialize();
