@@ -2269,10 +2269,64 @@ let cards = [
     {
         protocol: "Sloth",
         value: 0,
-        top: "",
-        middle: "",
+        top: "Your total value in this line is increased by 5 if this card is covered by a Sloth card.",
+        middle: "Draw cards equal to the number of lines where you have a lower total value than your opponent.",
         bottom: "",
         keywords: {}
+    },
+    {
+        protocol: "Sloth",
+        value: 1,
+        top: "",
+        middle: "Return 1 other card. If the returned card is one of your cards, refresh.",
+        bottom: "<div><span class='emphasis'>After you refresh:</span> Play the top card of your deck face-down in this stack.</div>",
+        keywords: {
+            play: true,
+            facedown: true,
+            return: true,
+            refresh: true
+        }
+    },
+    {
+        protocol: "Sloth",
+        value: 2,
+        top: "",
+        middle: "Flip 1 of your covered cards.",
+        bottom: "<div><span class='emphasis'>Start:</span> You may put 1 card from your hand on the bottom of your deck.</div>",
+        keywords: {
+            flip: true,
+        }
+    },
+    {
+        protocol: "Sloth",
+        value: 3,
+        top: "",
+        middle: "Your opponent discards 2 cards.",
+        bottom: "",
+        keywords: {
+            discard: true
+        }
+    },
+    {
+        protocol: "Sloth",
+        value: 4,
+        top: "",
+        middle: "",
+        bottom: "<div><span class='emphasis'>When this card would be covered:</span> First, flip 1 face-up card.</div>",
+        keywords: {
+            flip: true,
+            faceup: true
+        }
+    },
+    {
+        protocol: "Sloth",
+        value: 5,
+        top: "",
+        middle: "Discard 1 card.",
+        bottom: "",
+        keywords: {
+            discard: true
+        }
     },
     {
         protocol: "Wrath",
